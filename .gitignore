@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+secrets.py
+.Trash*
+settings.toml
+boot_out.txt
+.fseventsd/
+.metadata_never_index

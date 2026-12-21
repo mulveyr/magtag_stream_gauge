@@ -1,0 +1,37 @@
+# Save as settings.toml on CIRCUITPY. Keep that file private.
+CIRCUITPY_WIFI_SSID = "YOUR_WIFI"
+CIRCUITPY_WIFI_PASSWORD = "YOUR_PASSWORD"
+
+USGS_SITE = "04232050"
+USGS_NAME = "Allen Creek"
+USGS_TIMEZONE = "US/Eastern"
+
+# Optional USGS key. Leave blank for anonymous requests.
+USGS_API_KEY = ""
+UPDATE_MINUTES = 15
+DEFAULT_RANGE_HOURS = 1
+
+# "deep" = CircuitPython 11, four buttons + timer.
+# "light" keeps the program in memory between updates.
+SLEEP_MODE = "deep"
+
+WIFI_TIMEOUT_SECONDS = 20
+HTTP_TIMEOUT_SECONDS = 25
+ERROR_RETRY_MINUTES = 15
+NTP_HOST = "pool.ntp.org"
+
+# Break lines and mark normal observations OLD beyond this age.
+MAX_GAP_MINUTES = 72
+
+UPDATE_SCREEN = "button"
+UPDATE_LED = 1
+
+# Overnight power-saving schedule
+USGS_NIGHT_START = "23:00"
+USGS_NIGHT_END = "08:00"
+USGS_NIGHT_REFRESH_SECONDS = 1800
+
+
+LOW_BATTERY_MV = 3600
+LOW_BATTERY_REFRESH_MINUTES = 60
+
